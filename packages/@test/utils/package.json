@@ -1,0 +1,16 @@
+{
+  "name": "@test/utils",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/mod.ts"
+  },
+  "publishConfig": {
+    "exports": {
+      ".": "./dist/mod.js"
+    }
+  },
+  "dependencies": {
+    "effect": "catalog:"
+  }
+}
